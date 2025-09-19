@@ -1,0 +1,4 @@
+# File: .gitignore
+
+# Ignore sensitive configuration files
+config.php
